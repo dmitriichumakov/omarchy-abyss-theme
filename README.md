@@ -1,8 +1,8 @@
+![Abyss wallpaper collection](cover.png)
+
 # Abyss for Omarchy
 
 Deep ocean blue with luminous cyan accents. A dark theme with 3 wallpapers.
-
-![Abyss theme preview](preview.png)
 
 Background `#041523` · Foreground `#dcfcff` · Accent `#37edff`
 
@@ -24,6 +24,10 @@ omarchy theme bg next
 ## What's included
 
 The standard Omarchy palette, shell colors and wallpapers. The preview is rendered with Omarchy’s theme checker. This package leaves your desktop layout, shortcuts, plugins and icon set in place. Custom widgets, animated borders and Studio are separate from the theme.
+
+## Standard Omarchy preview
+
+![Abyss standard theme preview](preview.png)
 
 ## Wallpapers
 
