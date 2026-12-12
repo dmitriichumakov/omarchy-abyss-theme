@@ -1,0 +1,125 @@
+[bar]
+background = "#02101c"
+background-alpha = 0.81
+text = "#dcfcff"
+active = "#37edff"
+scale-with-font = true
+size-horizontal = 39
+size-vertical = 28
+
+[hyprland]
+active-border = "rgba(37edffff)"
+active-border-foreground = "rgba(37edffff)"
+
+[controls]
+normal-color = "#dcfcff"
+normal-fill-alpha = 0.095
+normal-border = "#dcfcff"
+normal-border-width = 1
+normal-border-alpha = 0.12
+hover-cursor-color = "#dcfcff"
+hover-cursor-fill-alpha = 0.18
+hover-cursor-border = "#dcfcff"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.18
+focus-color = "#dcfcff"
+focus-fill-alpha = 0.16
+focus-border = "#dcfcff"
+focus-border-width = 1
+focus-border-alpha = 0.4
+selected-color = "#dcfcff"
+selected-fill-alpha = 0.28
+selected-border = "#dcfcff"
+selected-border-width = 0
+selected-border-alpha = 1.0
+pressed-fill-alpha = 0.22
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.05
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#041523"
+background-alpha = 0.93
+text = "#dcfcff"
+border = "#36baff"
+border-alpha = 0.36
+
+[tooltip]
+background = "#02101c"
+background-alpha = 0.93
+text = "#dcfcff"
+border = "hyprland.active-border-foreground"
+border-alpha = 0.55
+
+[notifications]
+background = "#041523"
+background-alpha = 0.93
+text = "#dcfcff"
+border = "#36baff"
+border-alpha = 0.36
+countdown = "#37edff"
+
+[launcher]
+background = "#041523"
+background-alpha = 0.93
+text = "#dcfcff"
+border = "#36baff"
+border-alpha = 0.36
+scrim = "#02101c"
+scrim-alpha = 0.38
+selected-background = "#37edff"
+selected-background-alpha = 0.28
+selected-text = "#ffffff"
+selected-border = "hyprland.active-border-foreground"
+selected-border-alpha = 0.11
+
+[menu]
+background = "#041523"
+background-alpha = 0.93
+text = "#dcfcff"
+border = "#36baff"
+border-alpha = 0.36
+scrim = "#02101c"
+scrim-alpha = 0.38
+selected-background = "#37edff"
+selected-background-alpha = 0.28
+selected-text = "#ffffff"
+selected-border = "hyprland.active-border-foreground"
+selected-border-alpha = 0.11
+
+[polkit]
+background = "#02101c"
+background-alpha = 1.0
+text = "#dcfcff"
+text-error = "#37edff"
+border = "hyprland.active-border"
+border-error = "#37edff"
+border-alpha = 1.0
+scrim = "#02101c"
+scrim-alpha = 0.5
+accent = "#37edff"
+
+[lock]
+background = "#02101c"
+background-alpha = 0.86
+text = "#dcfcff"
+placeholder = "#9fcbdc"
+text-error = "#ff7188"
+border = "#37edff"
+border-active = "#37edff"
+border-error = "#ff7188"
+border-alpha = 0.82
+selection = "#37edff"
+selection-alpha = 0.45
+
+[image-picker]
+text = "#dcfcff"
+selected-border = "#37edff"
+selected-border-alpha = 1.0
+unselected-border = "#dcfcff"
+unselected-border-alpha = 0.28
